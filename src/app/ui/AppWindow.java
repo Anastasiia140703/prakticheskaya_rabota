@@ -9,11 +9,11 @@ import java.awt.*;
 public class AppWindow extends JFrame {
 	private static final long serialVersionUID = 1L;
 
-	public AppWindow(String title) {
+	public AppWindow(String title, int width, int height) {
 		super(title);
 		setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
 
-		setPreferredSize(new Dimension(600, 600));
+		setPreferredSize(new Dimension(width, height));
 		pack();
 		setLocationRelativeTo(null);
 
