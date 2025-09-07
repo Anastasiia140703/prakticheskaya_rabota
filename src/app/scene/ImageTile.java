@@ -4,8 +4,6 @@ import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
 import java.awt.RenderingHints;
-import java.awt.event.MouseAdapter;
-import java.awt.event.MouseEvent;
 import java.awt.image.BufferedImage;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -23,8 +21,6 @@ public class ImageTile extends JComponent {
 	private List<Integer> dimensions;
 
 	public float scale = 1.0f;
-
-	private Runnable onClick;
 
 	public ImageTile(String path) throws IOException {
 		this(ImageIO.read(ImageTile.class.getResourceAsStream(path)));
