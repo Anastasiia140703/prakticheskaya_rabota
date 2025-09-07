@@ -16,6 +16,5 @@ public class AppWindow extends JFrame {
 		setPreferredSize(new Dimension(width, height));
 		pack();
 		setLocationRelativeTo(null);
-
 	}
 }
